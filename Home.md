@@ -1,6 +1,7 @@
 
 ![Group_5_Banner](https://github.com/Rush1910/Images/assets/121183085/00e9ac78-269b-4bd4-ae91-386f296f4e35)
 ![your_pub_logo (1)](https://github.com/Rush1910/Images/assets/121183085/f0441db2-6f8c-43a1-80bf-7925d782f843)
-![Snacks (1)](https://github.com/Rush1910/Images/assets/121183085/a75e3b0d-9375-48bc-9ea9-fc89b6864868)
-![Draft_beer](https://github.com/Rush1910/Images/assets/121183085/70dcf1d5-84b8-4a35-b7fc-35fbf568b23f)
-![Foods](https://github.com/Rush1910/Images/assets/121183085/9a3a8179-9482-48d8-8c3e-7ecd1c213905)
+![Snacks__1_-removebg-preview](https://github.com/Rush1910/Images/assets/121183085/52586658-ccd9-40c2-919e-5e0cfacea073)
+![Draft_beer-removebg-preview](https://github.com/Rush1910/Images/assets/121183085/c9cef5c4-4c53-40cc-ac8c-3f7f8d498e6f)
+![Foods-removebg-preview](https://github.com/Rush1910/Images/assets/121183085/9b6c3061-c773-4606-a744-8bd9a1edbcab)
+
